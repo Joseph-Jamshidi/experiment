@@ -1,0 +1,33 @@
+@font-face {
+    font-family: 'IRANSansFaNum';
+    src: url('./assets/font/IRANSansWeb(FaNum).ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IranNastaliq';
+    src: url('./assets/font/IranNastaliq.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: 'IRANSansFaNum', sans-serif;
+    direction: rtl;
+    background-color: #ededed;
+}
+
+.ag-header-cell-label {
+    display: flex;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.ag-cell {
+    display: flex;
+    font-family: 'IRANSansFaNum', sans-serif;
+}
